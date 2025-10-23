@@ -1,0 +1,1 @@
+# wisata_candi_Daniel_Linpa
